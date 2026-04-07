@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "dev": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "preview": "npm --prefix client run preview",
+    "lint": "npm --prefix client run lint"
+  },
+  "dependencies": {
+    "motion": "^12.38.0"
+  }
+}
